@@ -30,4 +30,4 @@ let big = 23423452352353235423454235423534253453245n;
 let str = "hello";
 let phrase = "Hi and ${str}" // include string in other string
 ```
-* `""`, `''` and ```` 
+* `""`, `''` and `\`\`` 
