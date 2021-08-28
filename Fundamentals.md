@@ -59,7 +59,7 @@ let message;
 message = "hello";
 
 let message1 = "hello";
-
+```
 * old script use `var` instead of `let`
 
 ## Constant
