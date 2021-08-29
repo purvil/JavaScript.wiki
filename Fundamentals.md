@@ -67,3 +67,42 @@ let message1 = "hello";
 const PI = 3.14;
 ```
 
+## alert
+* It shows a message and waits for the user to press “OK”.
+```
+alert("Hello");
+```
+* mini window with message called **modal window**.
+* The word “modal” means that the visitor can’t interact with the rest of the page, press other buttons, etc, until they have dealt with the window. 
+
+## prompt
+* Shows modal window with text message, an input field and button to OK/Cancel
+```
+result = prompt(title, [default]);
+// title is text to show to visitor
+// default is defualt value for input field
+// [] breaket around default shows that parameter is optional
+```
+* The call to `prompt` returns the text from the input field or null if the input was canceled.
+```
+let age = prompt('How old are you?', 100);
+alert(`You are ${age} years old!`); // You are 100 years old!
+```
+* For IE, second default argument is needed, otherwise "undefined" will be shown. Do something like
+```
+let test = prompt("Test", ''); // <-- for IE
+```
+
+## Confirm
+```
+result = confirm(question);
+```
+* Modal window with question and 2 buttons OK, Cancel
+* Result is true if Ok is pressed, False if Cancel is pressed.
+```
+let isBoss = confirm("Are you the boss?");
+```
+--------------------
+Again MODAL = they pause script execution and don’t allow the visitor to interact with the rest of the page until the window has been dismissed.
+* The exact location and look of the modal window is determined by the browser.
+
