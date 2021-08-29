@@ -77,7 +77,32 @@ typeof null // object. (null is its own type, but JS return object here. For bac
 typeof Math  // object 
 // Math is a built-in object that provides mathematical operations
 ``` 
+# Type Conversions
+* Most of the time JS handles type conversion itself.
+   * `alert` automatically convert given value to string
+   * Maths operations convert value to numbers
+```
+// strign conversion
+let value = true;
+value = String(value) // value will be "true"
+// true become "true", false => "false", null => "null"
 
+// Numeric Conversion
+let str = "123";
+str = Number(str);
+// if string is NOT valid number, `NaN` is returned.
+// underfined => NaN
+// null => 0
+// true => 1
+// false => 0
+
+
+// Boolean conversion
+// 0, empty string, `null`, `undefined`, `NaN` become `false`
+// everything else `true` 
+// String "0" will be `true`
+// string " " will also be `true` // look closely, there is a space between quote.
+```
 # Object
 * Used to store more complex data (ex. Collections)
 
