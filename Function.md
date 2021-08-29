@@ -51,11 +51,12 @@ return (
   * "check…" – check something and return a boolean, etc.
 
 ##  Function Expression
+// Function declaration
 ```
 function sayHi() {
   alert( "Hello" );
 }
-
+// function expression
 let sayHi = function() {
   alert( "Hello" );
 }; // look at this semicolon it is needed
@@ -99,6 +100,40 @@ ask(
   function() { alert("You canceled the execution."); }
 );
 ```
+* A Function Expression is created when the execution reaches it and is usable only from that moment.
+* A Function Declaration can be called earlier than it is defined.  a global Function Declaration is visible in the whole script, no matter where it is. When JavaScript prepares to run the script, it first looks for global Function Declarations in it and creates the functions. We can think of it as an “initialization stage”. And after all Function Declarations are processed, the code is executed. 
+* In strict mode, when a Function Declaration is within a code block, it’s visible everywhere inside that block. But not outside of it.
+
+## Arrow functions
+```
+let func = (arg1, arg2, ..., argN) => expression
+```
+* above is shorter version of 
+```
+let func = function(arg1, arg2, ..., argN) {
+  return expression;
+};
+
+let sum = (a, b) => a + b;
+let sayHi = () => alert("Hello!");
+let double = n => n * 2;
+
+
+let age = prompt("What is your age?", 18);
+
+let welcome = (age < 18) ?
+  () => alert('Hello') :
+  () => alert("Greetings!");
+
+welcome();
+
+let sum = (a, b) => { 
+  let result = a + b;
+  return result; // if we use curly braces, then we need an explicit "return"
+};
+```
+
+
 
 
 
