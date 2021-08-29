@@ -51,7 +51,7 @@ let age = null;
 ```
 let age;
 // at this point age is undefined
-
+```
 -----------------------------
 * All above type is called PRIMITIVE : because they can only contain single thing. 
 ## `typeof`
